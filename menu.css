@@ -1,27 +1,46 @@
 body {
   margin: 0;
   font-family: 'Segoe UI', Tahoma, sans-serif;
-  background: linear-gradient(135deg, #0f172a, #1e293b);
+
+  background-image: url("fondo.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+
   color: white;
 }
 
-/* HEADER */
+
+/* HEADER GENERAL */
 .header {
   text-align: center;
   padding: 40px 20px 20px;
 }
 
-.header h1 {
-  margin: 0;
-  font-size: 32px;
-  color: #38bdf8;
-  text-shadow: 0 0 10px rgba(56, 189, 248, 0.7);
+/* TITULO FUTURISTA */
+.titulo {
+  font-size: 34px;
+  font-weight: bold;
+  color: #201aca; /* cian brillante */
+  letter-spacing: 2px;
+
+  text-shadow: 
+    0 0 5px #22d3ee,
+    0 0 10px #22d3ee,
+    0 0 20px #0ea5e9,
+    0 0 40px #0ea5e9;
 }
 
+/* AUTOR ESTILO NEÓN SUAVE */
 .autor {
-  margin-top: 10px;
+  margin-top: 15px;
   font-size: 18px;
-  color: #94a3b8;
+  color: #b2dbe4; /* violeta */
+
+  text-shadow:
+    0 0 5px #a78bfa,
+    0 0 10px #7c3aed;
 }
 
 /* CONTENIDO */
